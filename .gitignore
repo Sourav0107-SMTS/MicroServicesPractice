@@ -6,17 +6,21 @@
 
 # Maven
 target/
+.mvn/
+mvnw
+mvnw.cmd
 
-# IntelliJ
+# Git
+.gitattributes
+
+# IDE
 .idea/
-*.iml
-
-# VS Code
 .vscode/
+*.iml
 
 # Logs
 *.log
 
-# OS Files
+# OS
 .DS_Store
 Thumbs.db
